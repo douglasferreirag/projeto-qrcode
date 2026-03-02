@@ -1,11 +1,13 @@
+import chalk from "chalk";
+
 const mainPrompt = [
 
     {
 
         name: "select",
-        description: "Escolha a ferramenta (1 - QRCODE ou2 - para PASSWORD)" ,
+        description: chalk.yellow.bold( "Escolha a ferramenta (1 - QRCODE ou2 - para PASSWORD)") ,
         pattern: /^[1,2]+$/,
-        message:"Escolha apenas entre 1 e 2",
+        message: chalk.red.italic("Escolha apenas entre 1 e 2"),
         required: true,
 
     }
