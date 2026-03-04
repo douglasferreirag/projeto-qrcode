@@ -1,9 +1,12 @@
-import prompt from "prompt-sync";
-import promptQRCode from "../../prompt-qrcode";
-
+import prompt from "prompt";
+import promptQRCode from "../../prompt-qrcode.js";
+import handle from "./handle.js";
+1
 async function createQRCode(){
 
+    prompt.get(promptQRCode, handle );
 
+    prompt.start();
 
 
 }
