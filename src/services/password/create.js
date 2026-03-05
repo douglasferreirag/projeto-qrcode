@@ -1,5 +1,5 @@
 import chalk from "chalk"
-import handle from "./handle/handle.js";
+import handle from "./handle.js";
 
 
 async function createPassword(){
