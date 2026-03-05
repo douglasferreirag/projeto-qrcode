@@ -1,5 +1,6 @@
 import chalk from "chalk"
-import handle from "../qr-code/handle";
+import handle from "./handle/handle.js";
+
 
 async function createPassword(){
   
